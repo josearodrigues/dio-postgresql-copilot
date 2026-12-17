@@ -1,0 +1,347 @@
+{
+  "1": {
+    "name": "bulbasaur",
+    "genus": "Seed Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "2": {
+    "name": "ivysaur",
+    "genus": "Seed Pok\u00e9mon",
+    "evolves_from": "bulbasaur"
+  },
+  "3": {
+    "name": "venusaur",
+    "genus": "Seed Pok\u00e9mon",
+    "evolves_from": "ivysaur"
+  },
+  "4": {
+    "name": "charmander",
+    "genus": "Lizard Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "5": {
+    "name": "charmeleon",
+    "genus": "Flame Pok\u00e9mon",
+    "evolves_from": "charmander"
+  },
+  "6": {
+    "name": "charizard",
+    "genus": "Flame Pok\u00e9mon",
+    "evolves_from": "charmeleon"
+  },
+  "7": {
+    "name": "squirtle",
+    "genus": "Tiny Turtle Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "8": {
+    "name": "wartortle",
+    "genus": "Turtle Pok\u00e9mon",
+    "evolves_from": "squirtle"
+  },
+  "9": {
+    "name": "blastoise",
+    "genus": "Shellfish Pok\u00e9mon",
+    "evolves_from": "wartortle"
+  },
+  "10": {
+    "name": "caterpie",
+    "genus": "Worm Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "11": {
+    "name": "metapod",
+    "genus": "Cocoon Pok\u00e9mon",
+    "evolves_from": "caterpie"
+  },
+  "13": {
+    "name": "weedle",
+    "genus": "Hairy Bug Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "14": {
+    "name": "kakuna",
+    "genus": "Cocoon Pok\u00e9mon",
+    "evolves_from": "weedle"
+  },
+  "15": {
+    "name": "beedrill",
+    "genus": "Poison Bee Pok\u00e9mon",
+    "evolves_from": "kakuna"
+  },
+  "16": {
+    "name": "pidgey",
+    "genus": "Tiny Bird Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "17": {
+    "name": "pidgeotto",
+    "genus": "Bird Pok\u00e9mon",
+    "evolves_from": "pidgey"
+  },
+  "19": {
+    "name": "rattata",
+    "genus": "Mouse Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "20": {
+    "name": "raticate",
+    "genus": "Mouse Pok\u00e9mon",
+    "evolves_from": "rattata"
+  },
+  "25": {
+    "name": "pikachu",
+    "genus": "Mouse Pok\u00e9mon",
+    "evolves_from": "pichu"
+  },
+  "26": {
+    "name": "raichu",
+    "genus": "Mouse Pok\u00e9mon",
+    "evolves_from": "pikachu"
+  },
+  "27": {
+    "name": "sandshrew",
+    "genus": "Mouse Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "32": {
+    "name": "nidoran-m",
+    "genus": "Poison Pin Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "33": {
+    "name": "nidorino",
+    "genus": "Poison Pin Pok\u00e9mon",
+    "evolves_from": "nidoran-m"
+  },
+  "34": {
+    "name": "nidoking",
+    "genus": "Drill Pok\u00e9mon",
+    "evolves_from": "nidorino"
+  },
+  "35": {
+    "name": "clefairy",
+    "genus": "Fairy Pok\u00e9mon",
+    "evolves_from": "cleffa"
+  },
+  "37": {
+    "name": "vulpix",
+    "genus": "Fox Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "38": {
+    "name": "ninetales",
+    "genus": "Fox Pok\u00e9mon",
+    "evolves_from": "vulpix"
+  },
+  "50": {
+    "name": "diglett",
+    "genus": "Mole Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "51": {
+    "name": "dugtrio",
+    "genus": "Mole Pok\u00e9mon",
+    "evolves_from": "diglett"
+  },
+  "58": {
+    "name": "growlithe",
+    "genus": "Puppy Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "59": {
+    "name": "arcanine",
+    "genus": "Legendary Pok\u00e9mon",
+    "evolves_from": "growlithe"
+  },
+  "60": {
+    "name": "poliwag",
+    "genus": "Tadpole Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "61": {
+    "name": "poliwhirl",
+    "genus": "Tadpole Pok\u00e9mon",
+    "evolves_from": "poliwag"
+  },
+  "62": {
+    "name": "poliwrath",
+    "genus": "Tadpole Pok\u00e9mon",
+    "evolves_from": "poliwhirl"
+  },
+  "63": {
+    "name": "abra",
+    "genus": "Psi Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "64": {
+    "name": "kadabra",
+    "genus": "Psi Pok\u00e9mon",
+    "evolves_from": "abra"
+  },
+  "65": {
+    "name": "alakazam",
+    "genus": "Psi Pok\u00e9mon",
+    "evolves_from": "kadabra"
+  },
+  "66": {
+    "name": "machop",
+    "genus": "Superpower Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "67": {
+    "name": "machoke",
+    "genus": "Superpower Pok\u00e9mon",
+    "evolves_from": "machop"
+  },
+  "68": {
+    "name": "machamp",
+    "genus": "Superpower Pok\u00e9mon",
+    "evolves_from": "machoke"
+  },
+  "77": {
+    "name": "ponyta",
+    "genus": "Fire Horse Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "81": {
+    "name": "magnemite",
+    "genus": "Magnet Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "82": {
+    "name": "magneton",
+    "genus": "Magnet Pok\u00e9mon",
+    "evolves_from": "magnemite"
+  },
+  "83": {
+    "name": "farfetchd",
+    "genus": "Wild Duck Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "84": {
+    "name": "doduo",
+    "genus": "Twin Bird Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "86": {
+    "name": "seel",
+    "genus": "Sea Lion Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "87": {
+    "name": "dewgong",
+    "genus": "Sea Lion Pok\u00e9mon",
+    "evolves_from": "seel"
+  },
+  "92": {
+    "name": "gastly",
+    "genus": "Gas Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "93": {
+    "name": "haunter",
+    "genus": "Gas Pok\u00e9mon",
+    "evolves_from": "gastly"
+  },
+  "95": {
+    "name": "onix",
+    "genus": "Rock Snake Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "96": {
+    "name": "drowzee",
+    "genus": "Hypnosis Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "100": {
+    "name": "voltorb",
+    "genus": "Ball Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "101": {
+    "name": "electrode",
+    "genus": "Ball Pok\u00e9mon",
+    "evolves_from": "voltorb"
+  },
+  "107": {
+    "name": "hitmonchan",
+    "genus": "Punching Pok\u00e9mon",
+    "evolves_from": "tyrogue"
+  },
+  "109": {
+    "name": "koffing",
+    "genus": "Poison Gas Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "113": {
+    "name": "chansey",
+    "genus": "Egg Pok\u00e9mon",
+    "evolves_from": "happiny"
+  },
+  "114": {
+    "name": "tangela",
+    "genus": "Vine Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "120": {
+    "name": "staryu",
+    "genus": "Star Shape Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "121": {
+    "name": "starmie",
+    "genus": "Mysterious Pok\u00e9mon",
+    "evolves_from": "staryu"
+  },
+  "124": {
+    "name": "jynx",
+    "genus": "Human Shape Pok\u00e9mon",
+    "evolves_from": "smoochum"
+  },
+  "125": {
+    "name": "electabuzz",
+    "genus": "Electric Pok\u00e9mon",
+    "evolves_from": "elekid"
+  },
+  "126": {
+    "name": "magmar",
+    "genus": "Spitfire Pok\u00e9mon",
+    "evolves_from": "magby"
+  },
+  "129": {
+    "name": "magikarp",
+    "genus": "Fish Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "130": {
+    "name": "gyarados",
+    "genus": "Atrocious Pok\u00e9mon",
+    "evolves_from": "magikarp"
+  },
+  "137": {
+    "name": "porygon",
+    "genus": "Virtual Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "145": {
+    "name": "zapdos",
+    "genus": "Electric Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "147": {
+    "name": "dratini",
+    "genus": "Dragon Pok\u00e9mon",
+    "evolves_from": null
+  },
+  "148": {
+    "name": "dragonair",
+    "genus": "Dragon Pok\u00e9mon",
+    "evolves_from": "dratini"
+  },
+  "150": {
+    "name": "mewtwo",
+    "genus": "Genetic Pok\u00e9mon",
+    "evolves_from": null
+  }
+}

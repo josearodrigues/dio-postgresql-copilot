@@ -1,0 +1,715 @@
+{
+  "1": {
+    "name": "Bulbasaur",
+    "genus": "Seed Pok\u00e9mon",
+    "height_m": 0.7,
+    "weight_kg": 6.9,
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "evolves_from_name": null
+  },
+  "2": {
+    "name": "Ivysaur",
+    "genus": "Seed Pok\u00e9mon",
+    "height_m": 1.0,
+    "weight_kg": 13.0,
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "evolves_from_name": "Bulbasaur"
+  },
+  "3": {
+    "name": "Venusaur",
+    "genus": "Seed Pok\u00e9mon",
+    "height_m": 2.0,
+    "weight_kg": 100.0,
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "evolves_from_name": "Ivysaur"
+  },
+  "4": {
+    "name": "Charmander",
+    "genus": "Lizard Pok\u00e9mon",
+    "height_m": 0.6,
+    "weight_kg": 8.5,
+    "types": [
+      "fire"
+    ],
+    "evolves_from_name": null
+  },
+  "5": {
+    "name": "Charmeleon",
+    "genus": "Flame Pok\u00e9mon",
+    "height_m": 1.1,
+    "weight_kg": 19.0,
+    "types": [
+      "fire"
+    ],
+    "evolves_from_name": "Charmander"
+  },
+  "6": {
+    "name": "Charizard",
+    "genus": "Flame Pok\u00e9mon",
+    "height_m": 1.7,
+    "weight_kg": 90.5,
+    "types": [
+      "fire",
+      "flying"
+    ],
+    "evolves_from_name": "Charmeleon"
+  },
+  "7": {
+    "name": "Squirtle",
+    "genus": "Tiny Turtle Pok\u00e9mon",
+    "height_m": 0.5,
+    "weight_kg": 9.0,
+    "types": [
+      "water"
+    ],
+    "evolves_from_name": null
+  },
+  "8": {
+    "name": "Wartortle",
+    "genus": "Turtle Pok\u00e9mon",
+    "height_m": 1.0,
+    "weight_kg": 22.5,
+    "types": [
+      "water"
+    ],
+    "evolves_from_name": "Squirtle"
+  },
+  "9": {
+    "name": "Blastoise",
+    "genus": "Shellfish Pok\u00e9mon",
+    "height_m": 1.6,
+    "weight_kg": 85.5,
+    "types": [
+      "water"
+    ],
+    "evolves_from_name": "Wartortle"
+  },
+  "10": {
+    "name": "Caterpie",
+    "genus": "Worm Pok\u00e9mon",
+    "height_m": 0.3,
+    "weight_kg": 2.9,
+    "types": [
+      "bug"
+    ],
+    "evolves_from_name": null
+  },
+  "11": {
+    "name": "Metapod",
+    "genus": "Cocoon Pok\u00e9mon",
+    "height_m": 0.7,
+    "weight_kg": 9.9,
+    "types": [
+      "bug"
+    ],
+    "evolves_from_name": "Caterpie"
+  },
+  "13": {
+    "name": "Weedle",
+    "genus": "Hairy Bug Pok\u00e9mon",
+    "height_m": 0.3,
+    "weight_kg": 3.2,
+    "types": [
+      "bug",
+      "poison"
+    ],
+    "evolves_from_name": null
+  },
+  "14": {
+    "name": "Kakuna",
+    "genus": "Cocoon Pok\u00e9mon",
+    "height_m": 0.6,
+    "weight_kg": 10.0,
+    "types": [
+      "bug",
+      "poison"
+    ],
+    "evolves_from_name": "Weedle"
+  },
+  "15": {
+    "name": "Beedrill",
+    "genus": "Poison Bee Pok\u00e9mon",
+    "height_m": 1.0,
+    "weight_kg": 29.5,
+    "types": [
+      "bug",
+      "poison"
+    ],
+    "evolves_from_name": "Kakuna"
+  },
+  "16": {
+    "name": "Pidgey",
+    "genus": "Tiny Bird Pok\u00e9mon",
+    "height_m": 0.3,
+    "weight_kg": 1.8,
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "evolves_from_name": null
+  },
+  "17": {
+    "name": "Pidgeotto",
+    "genus": "Bird Pok\u00e9mon",
+    "height_m": 1.1,
+    "weight_kg": 30.0,
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "evolves_from_name": "Pidgey"
+  },
+  "19": {
+    "name": "Rattata",
+    "genus": "Mouse Pok\u00e9mon",
+    "height_m": 0.3,
+    "weight_kg": 3.5,
+    "types": [
+      "normal"
+    ],
+    "evolves_from_name": null
+  },
+  "20": {
+    "name": "Raticate",
+    "genus": "Mouse Pok\u00e9mon",
+    "height_m": 0.7,
+    "weight_kg": 18.5,
+    "types": [
+      "normal"
+    ],
+    "evolves_from_name": "Rattata"
+  },
+  "25": {
+    "name": "Pikachu",
+    "genus": "Mouse Pok\u00e9mon",
+    "height_m": 0.4,
+    "weight_kg": 6.0,
+    "types": [
+      "electric"
+    ],
+    "evolves_from_name": "Pichu"
+  },
+  "26": {
+    "name": "Raichu",
+    "genus": "Mouse Pok\u00e9mon",
+    "height_m": 0.8,
+    "weight_kg": 30.0,
+    "types": [
+      "electric"
+    ],
+    "evolves_from_name": "Pikachu"
+  },
+  "27": {
+    "name": "Sandshrew",
+    "genus": "Mouse Pok\u00e9mon",
+    "height_m": 0.6,
+    "weight_kg": 12.0,
+    "types": [
+      "ground"
+    ],
+    "evolves_from_name": null
+  },
+  "32": {
+    "name": "Nidoran-m",
+    "genus": "Poison Pin Pok\u00e9mon",
+    "height_m": 0.5,
+    "weight_kg": 9.0,
+    "types": [
+      "poison"
+    ],
+    "evolves_from_name": null
+  },
+  "33": {
+    "name": "Nidorino",
+    "genus": "Poison Pin Pok\u00e9mon",
+    "height_m": 0.9,
+    "weight_kg": 19.5,
+    "types": [
+      "poison"
+    ],
+    "evolves_from_name": "Nidoran-m"
+  },
+  "34": {
+    "name": "Nidoking",
+    "genus": "Drill Pok\u00e9mon",
+    "height_m": 1.4,
+    "weight_kg": 62.0,
+    "types": [
+      "poison",
+      "ground"
+    ],
+    "evolves_from_name": "Nidorino"
+  },
+  "35": {
+    "name": "Clefairy",
+    "genus": "Fairy Pok\u00e9mon",
+    "height_m": 0.6,
+    "weight_kg": 7.5,
+    "types": [
+      "fairy"
+    ],
+    "evolves_from_name": "Cleffa"
+  },
+  "37": {
+    "name": "Vulpix",
+    "genus": "Fox Pok\u00e9mon",
+    "height_m": 0.6,
+    "weight_kg": 9.9,
+    "types": [
+      "fire"
+    ],
+    "evolves_from_name": null
+  },
+  "38": {
+    "name": "Ninetales",
+    "genus": "Fox Pok\u00e9mon",
+    "height_m": 1.1,
+    "weight_kg": 19.9,
+    "types": [
+      "fire"
+    ],
+    "evolves_from_name": "Vulpix"
+  },
+  "50": {
+    "name": "Diglett",
+    "genus": "Mole Pok\u00e9mon",
+    "height_m": 0.2,
+    "weight_kg": 0.8,
+    "types": [
+      "ground"
+    ],
+    "evolves_from_name": null
+  },
+  "51": {
+    "name": "Dugtrio",
+    "genus": "Mole Pok\u00e9mon",
+    "height_m": 0.7,
+    "weight_kg": 33.3,
+    "types": [
+      "ground"
+    ],
+    "evolves_from_name": "Diglett"
+  },
+  "58": {
+    "name": "Growlithe",
+    "genus": "Puppy Pok\u00e9mon",
+    "height_m": 0.7,
+    "weight_kg": 19.0,
+    "types": [
+      "fire"
+    ],
+    "evolves_from_name": null
+  },
+  "59": {
+    "name": "Arcanine",
+    "genus": "Legendary Pok\u00e9mon",
+    "height_m": 1.9,
+    "weight_kg": 155.0,
+    "types": [
+      "fire"
+    ],
+    "evolves_from_name": "Growlithe"
+  },
+  "60": {
+    "name": "Poliwag",
+    "genus": "Tadpole Pok\u00e9mon",
+    "height_m": 0.6,
+    "weight_kg": 12.4,
+    "types": [
+      "water"
+    ],
+    "evolves_from_name": null
+  },
+  "61": {
+    "name": "Poliwhirl",
+    "genus": "Tadpole Pok\u00e9mon",
+    "height_m": 1.0,
+    "weight_kg": 20.0,
+    "types": [
+      "water"
+    ],
+    "evolves_from_name": "Poliwag"
+  },
+  "62": {
+    "name": "Poliwrath",
+    "genus": "Tadpole Pok\u00e9mon",
+    "height_m": 1.3,
+    "weight_kg": 54.0,
+    "types": [
+      "water",
+      "fighting"
+    ],
+    "evolves_from_name": "Poliwhirl"
+  },
+  "63": {
+    "name": "Abra",
+    "genus": "Psi Pok\u00e9mon",
+    "height_m": 0.9,
+    "weight_kg": 19.5,
+    "types": [
+      "psychic"
+    ],
+    "evolves_from_name": null
+  },
+  "64": {
+    "name": "Kadabra",
+    "genus": "Psi Pok\u00e9mon",
+    "height_m": 1.3,
+    "weight_kg": 56.5,
+    "types": [
+      "psychic"
+    ],
+    "evolves_from_name": "Abra"
+  },
+  "65": {
+    "name": "Alakazam",
+    "genus": "Psi Pok\u00e9mon",
+    "height_m": 1.5,
+    "weight_kg": 48.0,
+    "types": [
+      "psychic"
+    ],
+    "evolves_from_name": "Kadabra"
+  },
+  "66": {
+    "name": "Machop",
+    "genus": "Superpower Pok\u00e9mon",
+    "height_m": 0.8,
+    "weight_kg": 19.5,
+    "types": [
+      "fighting"
+    ],
+    "evolves_from_name": null
+  },
+  "67": {
+    "name": "Machoke",
+    "genus": "Superpower Pok\u00e9mon",
+    "height_m": 1.5,
+    "weight_kg": 70.5,
+    "types": [
+      "fighting"
+    ],
+    "evolves_from_name": "Machop"
+  },
+  "68": {
+    "name": "Machamp",
+    "genus": "Superpower Pok\u00e9mon",
+    "height_m": 1.6,
+    "weight_kg": 130.0,
+    "types": [
+      "fighting"
+    ],
+    "evolves_from_name": "Machoke"
+  },
+  "77": {
+    "name": "Ponyta",
+    "genus": "Fire Horse Pok\u00e9mon",
+    "height_m": 1.0,
+    "weight_kg": 30.0,
+    "types": [
+      "fire"
+    ],
+    "evolves_from_name": null
+  },
+  "81": {
+    "name": "Magnemite",
+    "genus": "Magnet Pok\u00e9mon",
+    "height_m": 0.3,
+    "weight_kg": 6.0,
+    "types": [
+      "electric",
+      "steel"
+    ],
+    "evolves_from_name": null
+  },
+  "82": {
+    "name": "Magneton",
+    "genus": "Magnet Pok\u00e9mon",
+    "height_m": 1.0,
+    "weight_kg": 60.0,
+    "types": [
+      "electric",
+      "steel"
+    ],
+    "evolves_from_name": "Magnemite"
+  },
+  "83": {
+    "name": "Farfetchd",
+    "genus": "Wild Duck Pok\u00e9mon",
+    "height_m": 0.8,
+    "weight_kg": 15.0,
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "evolves_from_name": null
+  },
+  "84": {
+    "name": "Doduo",
+    "genus": "Twin Bird Pok\u00e9mon",
+    "height_m": 1.4,
+    "weight_kg": 39.2,
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "evolves_from_name": null
+  },
+  "86": {
+    "name": "Seel",
+    "genus": "Sea Lion Pok\u00e9mon",
+    "height_m": 1.1,
+    "weight_kg": 90.0,
+    "types": [
+      "water"
+    ],
+    "evolves_from_name": null
+  },
+  "87": {
+    "name": "Dewgong",
+    "genus": "Sea Lion Pok\u00e9mon",
+    "height_m": 1.7,
+    "weight_kg": 120.0,
+    "types": [
+      "water",
+      "ice"
+    ],
+    "evolves_from_name": "Seel"
+  },
+  "92": {
+    "name": "Gastly",
+    "genus": "Gas Pok\u00e9mon",
+    "height_m": 1.3,
+    "weight_kg": 0.1,
+    "types": [
+      "ghost",
+      "poison"
+    ],
+    "evolves_from_name": null
+  },
+  "93": {
+    "name": "Haunter",
+    "genus": "Gas Pok\u00e9mon",
+    "height_m": 1.6,
+    "weight_kg": 0.1,
+    "types": [
+      "ghost",
+      "poison"
+    ],
+    "evolves_from_name": "Gastly"
+  },
+  "95": {
+    "name": "Onix",
+    "genus": "Rock Snake Pok\u00e9mon",
+    "height_m": 8.8,
+    "weight_kg": 210.0,
+    "types": [
+      "rock",
+      "ground"
+    ],
+    "evolves_from_name": null
+  },
+  "96": {
+    "name": "Drowzee",
+    "genus": "Hypnosis Pok\u00e9mon",
+    "height_m": 1.0,
+    "weight_kg": 32.4,
+    "types": [
+      "psychic"
+    ],
+    "evolves_from_name": null
+  },
+  "100": {
+    "name": "Voltorb",
+    "genus": "Ball Pok\u00e9mon",
+    "height_m": 0.5,
+    "weight_kg": 10.4,
+    "types": [
+      "electric"
+    ],
+    "evolves_from_name": null
+  },
+  "101": {
+    "name": "Electrode",
+    "genus": "Ball Pok\u00e9mon",
+    "height_m": 1.2,
+    "weight_kg": 66.6,
+    "types": [
+      "electric"
+    ],
+    "evolves_from_name": "Voltorb"
+  },
+  "107": {
+    "name": "Hitmonchan",
+    "genus": "Punching Pok\u00e9mon",
+    "height_m": 1.4,
+    "weight_kg": 50.2,
+    "types": [
+      "fighting"
+    ],
+    "evolves_from_name": "Tyrogue"
+  },
+  "109": {
+    "name": "Koffing",
+    "genus": "Poison Gas Pok\u00e9mon",
+    "height_m": 0.6,
+    "weight_kg": 1.0,
+    "types": [
+      "poison"
+    ],
+    "evolves_from_name": null
+  },
+  "113": {
+    "name": "Chansey",
+    "genus": "Egg Pok\u00e9mon",
+    "height_m": 1.1,
+    "weight_kg": 34.6,
+    "types": [
+      "normal"
+    ],
+    "evolves_from_name": "Happiny"
+  },
+  "114": {
+    "name": "Tangela",
+    "genus": "Vine Pok\u00e9mon",
+    "height_m": 1.0,
+    "weight_kg": 35.0,
+    "types": [
+      "grass"
+    ],
+    "evolves_from_name": null
+  },
+  "120": {
+    "name": "Staryu",
+    "genus": "Star Shape Pok\u00e9mon",
+    "height_m": 0.8,
+    "weight_kg": 34.5,
+    "types": [
+      "water"
+    ],
+    "evolves_from_name": null
+  },
+  "121": {
+    "name": "Starmie",
+    "genus": "Mysterious Pok\u00e9mon",
+    "height_m": 1.1,
+    "weight_kg": 80.0,
+    "types": [
+      "water",
+      "psychic"
+    ],
+    "evolves_from_name": "Staryu"
+  },
+  "124": {
+    "name": "Jynx",
+    "genus": "Human Shape Pok\u00e9mon",
+    "height_m": 1.4,
+    "weight_kg": 40.6,
+    "types": [
+      "ice",
+      "psychic"
+    ],
+    "evolves_from_name": "Smoochum"
+  },
+  "125": {
+    "name": "Electabuzz",
+    "genus": "Electric Pok\u00e9mon",
+    "height_m": 1.1,
+    "weight_kg": 30.0,
+    "types": [
+      "electric"
+    ],
+    "evolves_from_name": "Elekid"
+  },
+  "126": {
+    "name": "Magmar",
+    "genus": "Spitfire Pok\u00e9mon",
+    "height_m": 1.3,
+    "weight_kg": 44.5,
+    "types": [
+      "fire"
+    ],
+    "evolves_from_name": "Magby"
+  },
+  "129": {
+    "name": "Magikarp",
+    "genus": "Fish Pok\u00e9mon",
+    "height_m": 0.9,
+    "weight_kg": 10.0,
+    "types": [
+      "water"
+    ],
+    "evolves_from_name": null
+  },
+  "130": {
+    "name": "Gyarados",
+    "genus": "Atrocious Pok\u00e9mon",
+    "height_m": 6.5,
+    "weight_kg": 235.0,
+    "types": [
+      "water",
+      "flying"
+    ],
+    "evolves_from_name": "Magikarp"
+  },
+  "137": {
+    "name": "Porygon",
+    "genus": "Virtual Pok\u00e9mon",
+    "height_m": 0.8,
+    "weight_kg": 36.5,
+    "types": [
+      "normal"
+    ],
+    "evolves_from_name": null
+  },
+  "145": {
+    "name": "Zapdos",
+    "genus": "Electric Pok\u00e9mon",
+    "height_m": 1.6,
+    "weight_kg": 52.6,
+    "types": [
+      "electric",
+      "flying"
+    ],
+    "evolves_from_name": null
+  },
+  "147": {
+    "name": "Dratini",
+    "genus": "Dragon Pok\u00e9mon",
+    "height_m": 1.8,
+    "weight_kg": 3.3,
+    "types": [
+      "dragon"
+    ],
+    "evolves_from_name": null
+  },
+  "148": {
+    "name": "Dragonair",
+    "genus": "Dragon Pok\u00e9mon",
+    "height_m": 4.0,
+    "weight_kg": 16.5,
+    "types": [
+      "dragon"
+    ],
+    "evolves_from_name": "Dratini"
+  },
+  "150": {
+    "name": "Mewtwo",
+    "genus": "Genetic Pok\u00e9mon",
+    "height_m": 2.0,
+    "weight_kg": 122.0,
+    "types": [
+      "psychic"
+    ],
+    "evolves_from_name": null
+  }
+}
